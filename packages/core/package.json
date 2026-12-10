@@ -74,7 +74,7 @@
 		"googleapis": "^144.0.0",
 		"isolated-vm": "^6.0.0",
 		"long-timeout": "^0.1.1",
-		"minimatch": "^10.2.4",
+		"minimatch": "^11.0.10",
 		"zod": "^4.1.11",
 		"zod-to-json-schema": "^3.25.2"
 	},
